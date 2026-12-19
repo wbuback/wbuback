@@ -2,6 +2,12 @@
 
 **Liderança técnica · Arquitetura de software · IA aplicada**
 
+[![Site pessoal](https://img.shields.io/badge/buback.dev-005967?style=flat-square&logo=googlechrome&logoColor=white)](https://www.buback.dev/)
+[![Instagram](https://img.shields.io/badge/Instagram-005967?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/buback/)
+[![TikTok](https://img.shields.io/badge/TikTok-005967?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@wbuback)
+[![YouTube](https://img.shields.io/badge/YouTube-005967?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@wbuback)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-005967?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/buback/)
+
 Trabalho com produtos digitais no Grupo Águia Branca, fundei a Moopix Tecnologia e ensino desenvolvimento de software no SENAC-ES. Tenho mais de 17 anos de experiência em desenvolvimento e arquitetura, com atuação em .NET, integrações e automação.
 
 ## Projetos públicos
